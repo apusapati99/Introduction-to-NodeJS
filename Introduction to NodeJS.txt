@@ -1,0 +1,34 @@
+1.Running JavaScript code using NodeCLI
+index.js (code)
+const greetings = (name) => {
+  console.log(`Hello ${name}`);
+};
+
+greetings("Nageshwara Rao");
+greetings("Sarala");
+
+2. Common JS Module - Default exports
+calculator.js 
+const add = (a, b) => a + b;
+module.exports = add;
+index.js
+const add = require("./calculator");
+console.log(add(10, 5));
+
+3.Common JS Modules - Named exports
+calculator.js
+const add = (a, b) => a + b;
+const sub = (a, b) => a - b;
+module.exports.add = add; or exports.add = add(Named Exports)
+module.exports.sub = sub;
+
+4.Modern JS Module Exports
+Default Exports 
+Calculations.mjs
+const add = (a, b) => a + b;
+export default add;
+index.mjs
+import add from "./calculation.mjs";
+console.log(add(10, 10));
+
+
